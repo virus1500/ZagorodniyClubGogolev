@@ -63,31 +63,31 @@
       <SubType>Designer</SubType>
     </ApplicationDefinition>
     <Compile Include="Model\Clubs.cs">
-      <DependentUpon>ModelCLub.tt</DependentUpon>
+      <DependentUpon>ModelClub.tt</DependentUpon>
     </Compile>
-    <Compile Include="Model\ModelCLub.Context.cs">
+    <Compile Include="Model\ModelClub.Context.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>ModelCLub.Context.tt</DependentUpon>
+      <DependentUpon>ModelClub.Context.tt</DependentUpon>
     </Compile>
-    <Compile Include="Model\ModelCLub.cs">
+    <Compile Include="Model\ModelClub.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>ModelCLub.tt</DependentUpon>
+      <DependentUpon>ModelClub.tt</DependentUpon>
     </Compile>
-    <Compile Include="Model\ModelCLub.Designer.cs">
+    <Compile Include="Model\ModelClub.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>ModelCLub.edmx</DependentUpon>
+      <DependentUpon>ModelClub.edmx</DependentUpon>
     </Compile>
     <Compile Include="Model\Role.cs">
-      <DependentUpon>ModelCLub.tt</DependentUpon>
+      <DependentUpon>ModelClub.tt</DependentUpon>
     </Compile>
     <Compile Include="Model\TypeCLub.cs">
-      <DependentUpon>ModelCLub.tt</DependentUpon>
+      <DependentUpon>ModelClub.tt</DependentUpon>
     </Compile>
     <Compile Include="Model\User.cs">
-      <DependentUpon>ModelCLub.tt</DependentUpon>
+      <DependentUpon>ModelClub.tt</DependentUpon>
     </Compile>
     <Compile Include="View\Windows\AuthorizationWindow.xaml.cs">
       <DependentUpon>AuthorizationWindow.xaml</DependentUpon>
@@ -133,12 +133,12 @@
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <EntityDeploy Include="Model\ModelCLub.edmx">
+    <EntityDeploy Include="Model\ModelClub.edmx">
       <Generator>EntityModelCodeGenerator</Generator>
-      <LastGenOutput>ModelCLub.Designer.cs</LastGenOutput>
+      <LastGenOutput>ModelClub.Designer.cs</LastGenOutput>
     </EntityDeploy>
-    <None Include="Model\ModelCLub.edmx.diagram">
-      <DependentUpon>ModelCLub.edmx</DependentUpon>
+    <None Include="Model\ModelClub.edmx.diagram">
+      <DependentUpon>ModelClub.edmx</DependentUpon>
     </None>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
@@ -151,19 +151,19 @@
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
-    <Content Include="Model\ModelCLub.Context.tt">
-      <Generator>TextTemplatingFileGenerator</Generator>
-      <LastGenOutput>ModelCLub.Context.cs</LastGenOutput>
-      <DependentUpon>ModelCLub.edmx</DependentUpon>
-    </Content>
-    <Content Include="Model\ModelCLub.tt">
-      <Generator>TextTemplatingFileGenerator</Generator>
-      <DependentUpon>ModelCLub.edmx</DependentUpon>
-      <LastGenOutput>ModelCLub.cs</LastGenOutput>
-    </Content>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
   </ItemGroup>
   <ItemGroup>
-    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+    <Content Include="Model\ModelClub.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>ModelClub.edmx</DependentUpon>
+      <LastGenOutput>ModelClub.Context.cs</LastGenOutput>
+    </Content>
+    <Content Include="Model\ModelClub.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>ModelClub.edmx</DependentUpon>
+      <LastGenOutput>ModelClub.cs</LastGenOutput>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

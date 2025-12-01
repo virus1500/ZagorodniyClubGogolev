@@ -22,6 +22,7 @@ namespace ZagorodniyClubGogolev.View.Windows
     /// </summary>
     public partial class RegistrationWindow : Window
     {
+
         public RegistrationWindow()
         {
             InitializeComponent();
@@ -38,6 +39,10 @@ namespace ZagorodniyClubGogolev.View.Windows
             }
             else
             {
+                bool regAcc=App.context.User.Any(u=>u.Login==LoginTB.Text);
+                if(regAcc == false)
+                {
+                    
                 if (PassPB.Password == RepeatPassPB.Password)
                 {
                     User user = new User()
@@ -62,6 +67,11 @@ namespace ZagorodniyClubGogolev.View.Windows
                 else
                 {
                     MessageBox.Show("Пароли не совпадают");
+                }
+                }
+                else
+                {
+                    MessageBox.Show("Логин уже существует");
                 }
             }
         }

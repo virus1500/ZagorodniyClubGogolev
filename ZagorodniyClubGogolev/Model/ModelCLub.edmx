@@ -193,7 +193,7 @@
           <End Role="Clubs" Type="Self.Clubs" Multiplicity="*" />
           <End Role="User" Type="Self.User" Multiplicity="*" />
         </Association>
-        <EntityContainer Name="ClubBDEntities" annotation:LazyLoadingEnabled="true">
+        <EntityContainer Name="ClubBDEntities1" annotation:LazyLoadingEnabled="true">
           <EntitySet Name="Clubs" EntityType="Self.Clubs" />
           <EntitySet Name="Role" EntityType="Self.Role" />
           <EntitySet Name="TypeCLub" EntityType="Self.TypeCLub" />
@@ -216,7 +216,7 @@
     <!-- C-S mapping content -->
     <edmx:Mappings>
       <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
-        <EntityContainerMapping StorageEntityContainer="Хранилище ClubBDModelContainer" CdmEntityContainer="ClubBDEntities">
+        <EntityContainerMapping StorageEntityContainer="Хранилище ClubBDModelContainer" CdmEntityContainer="ClubBDEntities1">
           <EntitySetMapping Name="Clubs">
             <EntityTypeMapping TypeName="ClubBDModel.Clubs">
               <MappingFragment StoreEntitySet="Clubs">

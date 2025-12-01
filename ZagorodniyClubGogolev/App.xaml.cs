@@ -14,7 +14,7 @@ namespace ZagorodniyClubGogolev
     /// </summary>
     public partial class App : Application
     {
-        public static ClubBDEntities context = new ClubBDEntities();
+        public static ClubBDEntities1 context = new ClubBDEntities1();
         public static User user = new User();
         public static Clubs club = new Clubs();
     }
