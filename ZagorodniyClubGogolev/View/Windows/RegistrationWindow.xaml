@@ -35,19 +35,19 @@
 
         <TextBlock FontSize="20" Grid.Row="1" Grid.ColumnSpan="3" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="1" Text="Загородный клуб Осень"/>
 
-        <TextBlock Grid.Row="3" Grid.Column="1" Text="Логин"/>
+        <TextBlock FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="3" Grid.Column="1" Text="Логин"/>
         <TextBox Height="40" Grid.Row="3" Grid.Column="3" x:Name="LoginTB" />
 
-        <TextBlock Grid.Row="5" Grid.Column="1" Text="Почта"/>
+        <TextBlock FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="5" Grid.Column="1" Text="Почта"/>
         <TextBox Height="40" Grid.Row="5" Grid.Column="3" x:Name="EmailTB" />
 
-        <TextBlock Grid.Row="7" Grid.Column="1" Text="Телефон"/>
+        <TextBlock FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="7" Grid.Column="1" Text="Телефон"/>
         <TextBox Height="40" Grid.Row="7" Grid.Column="3" x:Name="PhoneTB" />
 
-        <TextBlock Grid.Row="9" Grid.Column="1" Text="Пароль"/>
+        <TextBlock FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="9" Grid.Column="1" Text="Пароль"/>
         <PasswordBox Height="40" Grid.Row="9" Grid.Column="3" x:Name="PassPB"/>
 
-        <TextBlock Grid.Row="11" Grid.Column="1" Text="Повторите пароль пароль"/>
+        <TextBlock FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="11" Grid.Column="1" Text="Повторите пароль пароль"/>
         <PasswordBox Height="40" Grid.Row="11" Grid.Column="3" x:Name="RepeatPassPB"/>
 
         <Button Height="40" Grid.Row="13" HorizontalAlignment="Center" Width="340" Grid.Column="1" Grid.ColumnSpan="3" Content="Войти" Name="LoginBtn" Click="LoginBtn_Click"/>

@@ -27,12 +27,12 @@
             <RowDefinition Height="20" />
         </Grid.RowDefinitions>
 
-        <TextBlock FontSize="20" Grid.Row="1" Grid.ColumnSpan="3" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="1" Text="Загородный клуб Осень"/>
+        <TextBlock FontSize="20" Grid.Row="1" Grid.ColumnSpan="3" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Column="1" Text="Загородный клуб Времена года"/>
 
-        <TextBlock Grid.Row="3" Grid.Column="1" Text="Логин"/>
+        <TextBlock FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="3" Grid.Column="1" Text="Логин"/>
         <TextBox Height="40" Grid.Row="3" Grid.Column="3" x:Name="LoginTB" />
 
-        <TextBlock Grid.Row="5" Grid.Column="1" Text="Пароль"/>
+        <TextBlock FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center" Grid.Row="5" Grid.Column="1" Text="Пароль"/>
         <PasswordBox Height="40" Grid.Row="5" Grid.Column="3" x:Name="PassPB"/>
 
         <Button Margin="0 0 1 0" Height="40" Grid.Row="7" Grid.Column="1" Content="Нет аккаунта?" Name="NoAccBtn" Click="NoAccBtn_Click"/>
